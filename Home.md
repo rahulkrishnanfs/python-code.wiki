@@ -1,1 +1,1 @@
-# Journey of Python tutorial from beginners to expert
+# Journey of Python from beginners to expert
